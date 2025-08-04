@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="shortcut icon" href="./favicon-32x32.png" type="image/png">
+    <link rel="stylesheet" href="./style.css/style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Easybank Landing Page</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <a href="#" class="header__logo">
+                <img src="images/logo-dark.svg" alt="Easybank logo">
+            </a>
+            <div class="header__toggle hide-for-desktop">
+                <img src="./icon-hamburger.svg" alt="Hamburger menu icon" class="icon-hamburger">
+                <img src="./icon-close.svg" alt="Close menu icon" class="icon-close">
+            </div>
+            <nav class="header__nav hide-for-mobile">
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Contact</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Careers</a></li>
+                </ul>
+            </nav>
+            <a href="#" class="button header__btn hide-for-mobile">Request Invite</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <div class="hero__content">
+                    <h1>Next generation digital banking</h1>
+                    <p>
+                        Take your financial life online. Your Easybank account will be a one-stop-shop for spending, saving, budgeting, investing, and much more.
+                    </p>
+                    <a href="#" class="button">Request Invite</a>
+                </div>
+                <div class="hero__image">
+                    <img src="design/bg-intro-desktop.svg" alt="Hero background" class="hero__image-bg desktop-bg">
+                    <img src="design/bg-intro-mobile.svg" alt="Hero background" class="hero__image-bg mobile-bg">
+                    <img src="images/image-mockups.png" alt="Mockups of mobile phones" class="hero__image-mockups">
+                </div>
+            </div>
+        </section>
+
+        <section class="features">
+            <div class="container">
+                <h2 class="features__heading">Why choose Digitalbank?</h2>
+                <p class="features__intro">
+                    We leverage Open Banking to turn your bank account into your financial hub. Control your finances like never before.
+                </p>
+                <div class="features__grid">
+                    <div class="feature-item">
+                        <img src="design/icon-online.svg" alt="Online banking icon">
+                        <h3>Online Banking</h3>
+                        <p>
+                            Our modern web and mobile applications allow you to keep track of your finances wherever you are in the world.
+                        </p>
+                    </div>
+                    <div class="feature-item">
+                        <img src="design/icon-budgeting.svg" alt="Simple budgeting icon">
+                        <h3>Simple Budgeting</h3>
+                        <p>
+                            See exactly where your money goes each month. Receive notifications when you’re close to hitting your limits.
+                        </p>
+                    </div>
+                    <div class="feature-item">
+                        <img src="design/icon-onboarding.svg" alt="Fast onboarding icon">
+                        <h3>Fast Onboarding</h3>
+                        <p>
+                            We don’t do instant deposits. We don’t do pointless paperwork. Open your account in minutes online and start managing your money right away.
+                        </p>
+                    </div>
+                    <div class="feature-item">
+                        <img src="design/icon-api.svg" alt="Open API icon">
+                        <h3>Open API</h3>
+                        <p>
+                            Manage your spending with powerful insights on every transaction. Understand where your money is going and make smarter decisions.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="articles">
+            <div class="container">
+                <h2>Latest Articles</h2>
+                <div class="articles__grid">
+                    <div class="article-card">
+                        <div class="article-card__image">
+                            <img src="design/image-currency.jpg" alt="Image for article about currency">
+                        </div>
+                        <div class="article-card__content">
+                            <span class="article-card__author">By Claire Robinson</span>
+                            <a href="#" class="article-card__title">Receive money in any currency with no fees</a>
+                            <p class="article-card__description">
+                                The world is getting smaller and we’re becoming more mobile. So why should you be forced to only receive money in a single currency?
+                            </p>
+                        </div>
+                    </div>
+                    <div class="article-card">
+                        <div class="article-card__image">
+                            <img src="design/image-restaurant.jpg" alt="Image for article about restaurant">
+                        </div>
+                        <div class="article-card__content">
+                            <span class="article-card__author">By Wilson Hutton</span>
+                            <a href="#" class="article-card__title">Treat yourself without worrying about money</a>
+                            <p class="article-card__description">
+                                Our simple budgeting feature allows you to separate out your spending and set realistic limits each month.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="article-card">
+                        <div class="article-card__image">
+                            <img src="design/image-plane.jpg" alt="Image for article about plane travel">
+                        </div>
+                        <div class="article-card__content">
+                            <span class="article-card__author">By Wilson Hutton</span>
+                            <a href="#" class="article-card__title">Take your Easybank card wherever you go</a>
+                            <p class="article-card__description">
+                                We want you to enjoy your travels. This is why we don’t charge any fees on purchases while you’re abroad.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="article-card">
+                        <div class="article-card__image">
+                            <img src="design/image-confetti.jpg" alt="Image for article about confetti">
+                        </div>
+                        <div class="article-card__content">
+                            <span class="article-card__author">By Claire Robinson</span>
+                            <a href="#" class="article-card__title">Our Blobal coverage is growing</a>
+                            <p class="article-card__description">
+                                See how we can help your business grow with our seamless integration of payment methods and APIs.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__col footer__col--brand">
+                <a href="#" class="footer__logo">
+                    <img src="design/logo-light.svg" alt="Easybank logo">
+                </a>
+                <div class="footer__socials">
+                    <a href="#"><img src="design/icon-facebook.svg" alt="Facebook icon"></a>
+                    <a href="#"><img src="design/icon-youtube.svg" alt="Youtube icon"></a>
+                    <a href="#"><img src="design/icon-twitter.svg" alt="Twitter icon"></a>
+                    <a href="#"><img src="design/icon-pinterest.svg" alt="Pinterest icon"></a>
+                    <a href="#"><img src="design/icon-instagram.svg" alt="Instagram icon"></a>
+                </div>
+            </div>
+            <div class="footer__col footer__col--links">
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Contact</a></li>
+                    <li><a href="#">Blog</a></li>
+                </ul>
+            </div>
+            <div class="footer__col footer__col--links">
+                <ul>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Support</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+            <div class="footer__col footer__col--action-copyright">
+                <a href="#" class="button footer__btn">Request Invite</a>
+                <p>&copy; Easybank. All Rights Reserved</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
